@@ -151,6 +151,15 @@ export const projects: { title: T; text: T; tags: string[]; href: string; with?:
     with: { name: 'g4ix', href: 'https://github.com/g4ix' },
   },
   {
+    title: { en: 'Generative AI in computer science teaching', it: "IA generativa nella didattica dell'informatica" },
+    text: {
+      en: 'A report on the GenAI-Ped framework and a proposed 3-hour lab, "The Code Judge", where students constrain the AI and stress-test its code. Not yet tried in class. PDF in Italian.',
+      it: 'Relazione sul framework GenAI-Ped e proposta di un laboratorio di 3 ore, «Il Giudice del Codice», in cui gli studenti vincolano l\'IA e ne mettono alla prova il codice. Non ancora sperimentata in classe. PDF.',
+    },
+    tags: ['Generative AI', 'Education', 'UDL'],
+    href: '/ia-generativa-didattica-informatica.pdf',
+  },
+  {
     title: { en: 'Generative AI card game', it: 'Gioco di carte con IA generativa' },
     text: {
       en: 'A complete card game, with story, rulebook, three factions and all the artwork, designed with generative AI. Prompts included.',
