@@ -93,7 +93,7 @@ a.project h3 span { color: var(--accent); }
 .pubs .authors, .pubs em { color: var(--muted); font-size: 0.95rem; }
 .pubs u { text-decoration-color: var(--accent); }
 .badge { align-self: flex-start; font-family: var(--mono); font-size: 0.72rem; border-radius: 6px; padding: 0 0.45rem; margin-bottom: 0.2rem; }
-.badge.published { background: var(--accent-soft); color: var(--accent); }
+.badge.published, .badge.presented { background: var(--accent-soft); color: var(--accent); }
 .badge.review { background: var(--review-soft); color: var(--review); }
 
 .timeline, .skills { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.6rem 1rem; margin: 0; }

@@ -18,7 +18,7 @@ export const site = {
     github: 'https://github.com/gabrielefontanot',
     linkedin: 'https://www.linkedin.com/in/gabriele-fontanot-289a3b24b',
     scholar: '',
-    orcid: '',
+    orcid: 'https://orcid.org/0009-0003-1387-7901',
     // Path of a CV PDF in public/ (e.g. '/cv.pdf'). Empty = no download button.
     cv: '/cv-gabriele-fontanot.pdf',
   },
@@ -60,6 +60,7 @@ export const ui = {
   downloadCv: { en: 'Download CV (PDF)', it: 'Scarica il CV (PDF)' } as T,
   status: {
     published: { en: 'Published', it: 'Pubblicato' } as T,
+    presented: { en: 'Presented', it: 'Presentato' } as T,
     review: { en: 'Under review', it: 'In revisione' } as T,
   },
   switchLang: { en: 'Italiano', it: 'English' } as T,
@@ -77,8 +78,8 @@ export const news: { date: string; text: T }[] = [
   {
     date: '2026-10',
     text: {
-      en: 'Our paper on LLM-supported conversational microlearning is published at MIS4TEL 2026 (Naples).',
-      it: "Pubblicato a MIS4TEL 2026 (Napoli) il nostro articolo sul microlearning conversazionale supportato da LLM.",
+      en: 'Presented our paper on LLM-supported conversational microlearning at MIS4TEL 2026 in Naples.',
+      it: "Presentato a MIS4TEL 2026 a Napoli il nostro articolo sul microlearning conversazionale supportato da LLM.",
     },
   },
   {
@@ -115,14 +116,14 @@ export const research: { title: T; text: T; tags: string[]; links: { label: stri
 ];
 
 export const publications: {
-  status: 'published' | 'review';
+  status: 'published' | 'presented' | 'review';
   authors: string;
   title: string;
   venue: string;
   links: { label: string; href: string }[];
 }[] = [
   {
-    status: 'published',
+    status: 'presented',
     authors: 'A. Azzini, I. Celino, A. Pamio, G. Fontanot',
     title: 'Instructor assessment of LLM-supported design of conversational microlearning',
     venue: 'MIS4TEL 2026, Naples, Italy',
