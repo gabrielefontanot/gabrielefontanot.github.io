@@ -43,8 +43,8 @@ export const ui = {
     it: "Ho una Laurea Magistrale in Informatica all'Università di Udine. Nella tesi ho sviluppato una pipeline basata su LLM che estrae informazioni dagli articoli scientifici e le trasforma in knowledge graph. Mi interessano l'analisi dei dati e l'intelligenza artificiale applicata.",
   } as T,
   interests: {
-    en: ['LLMs & agentic pipelines', 'Knowledge graphs & ontologies', 'Data analysis', 'Machine learning'],
-    it: ['LLM e pipeline agentiche', 'Knowledge graph e ontologie', 'Analisi dei dati', 'Machine learning'],
+    en: ['LLMs & agentic pipelines', 'Generative AI', 'Knowledge graphs & ontologies', 'Data analysis', 'Machine learning'],
+    it: ['LLM e pipeline agentiche', 'IA generativa', 'Knowledge graph e ontologie', 'Analisi dei dati', 'Machine learning'],
   },
   headings: {
     news: { en: 'News', it: 'Novità' } as T,
