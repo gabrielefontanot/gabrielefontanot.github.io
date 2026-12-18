@@ -57,6 +57,7 @@ export const ui = {
     beyond: { en: 'Beyond work', it: 'Fuori dal lavoro' } as T,
   },
   with: { en: 'with', it: 'con' } as T,
+  thesis: { en: 'Thesis', it: 'Tesi' } as T,
   downloadCv: { en: 'Download CV (PDF)', it: 'Scarica il CV (PDF)' } as T,
   status: {
     published: { en: 'Published', it: 'Pubblicato' } as T,
@@ -199,18 +200,26 @@ export const experience: { when: string; role: T; where: string; text: T }[] = [
   },
 ];
 
-export const education: { when: string; degree: T; where: string; note: T }[] = [
+export const education: { when: string; degree: T; where: string; note: T; thesis?: T }[] = [
   {
     when: '2024 – 12/2026',
     degree: { en: 'M.Sc. in Computer Science, Big Data Analytics', it: 'Laurea Magistrale in Informatica, Big Data Analytics' },
     where: 'Università degli Studi di Udine',
     note: { en: '110/110 cum laude', it: '110/110 e lode' },
+    thesis: {
+      en: 'From literature to knowledge graphs: extraction, characterisation and tracing of questionnaires with an LLM-based agentic pipeline',
+      it: 'Dalla letteratura ai knowledge graph: estrazione, caratterizzazione e tracciamento di questionari mediante una pipeline agentica basata su LLM',
+    },
   },
   {
     when: '2020 – 2024',
     degree: { en: 'B.Sc. in Computer Science', it: 'Laurea Triennale in Informatica' },
     where: 'Università degli Studi di Udine',
-    note: { en: '91/110 · Thesis on data donation in Italy', it: '91/110 · Tesi sulla data donation in Italia' },
+    note: { en: '91/110', it: '91/110' },
+    thesis: {
+      en: 'A study on the spread of data donation in Italy',
+      it: 'Studio sulla diffusione della data donation in Italia',
+    },
   },
 ];
 

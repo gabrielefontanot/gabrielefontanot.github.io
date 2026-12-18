@@ -93,7 +93,7 @@ const contacts = [
       {education.map((e) => (
         <>
           <dt>{e.when}</dt>
-          <dd><strong>{e.degree[lang]}</strong> · {e.where}<br /><span>{e.note[lang]}</span></dd>
+          <dd><strong>{e.degree[lang]}</strong> · {e.where}<br /><span>{e.note[lang]}</span>{e.thesis && <><br /><span>{ui.thesis[lang]}: <em>{e.thesis[lang]}</em></span></>}</dd>
         </>
       ))}
     </dl>
