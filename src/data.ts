@@ -39,8 +39,8 @@ export const ui = {
     cv: { en: 'CV', it: 'CV' } as T,
   },
   about: {
-    en: 'I hold an M.Sc. in Computer Science (Big Data Analytics) from the University of Udine. I work on data analysis and artificial intelligence, and in particular on how large language models can extract structured knowledge from scientific literature and turn it into knowledge graphs.',
-    it: "Ho una Laurea Magistrale in Informatica (Big Data Analytics) all'Università di Udine. Mi occupo di analisi dei dati e intelligenza artificiale, in particolare di come i large language model possono estrarre conoscenza strutturata dalla letteratura scientifica e trasformarla in knowledge graph.",
+    en: 'I hold an M.Sc. in Computer Science from the University of Udine. In my thesis I built an LLM-based pipeline that extracts information from scientific papers and turns it into knowledge graphs. I am interested in data analysis and applied artificial intelligence.',
+    it: "Ho una Laurea Magistrale in Informatica all'Università di Udine. Nella tesi ho sviluppato una pipeline basata su LLM che estrae informazioni dagli articoli scientifici e le trasforma in knowledge graph. Mi interessano l'analisi dei dati e l'intelligenza artificiale applicata.",
   } as T,
   interests: {
     en: ['LLMs & agentic pipelines', 'Knowledge graphs & ontologies', 'Data analysis', 'Machine learning'],
