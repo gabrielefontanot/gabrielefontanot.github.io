@@ -82,13 +82,6 @@ export const news: { date: string; text: T }[] = [
       it: "Presentato a MIS4TEL 2026 a Napoli il nostro articolo sul microlearning conversazionale supportato da LLM.",
     },
   },
-  {
-    date: '2026-03',
-    text: {
-      en: 'Started an internship as Junior Knowledge Researcher at Cefriel, Milan.',
-      it: 'Iniziato il tirocinio come Junior Knowledge Researcher in Cefriel, a Milano.',
-    },
-  },
 ];
 
 export const research: { title: T; text: T; tags: string[]; links: { label: string; href: string }[] }[] = [
@@ -217,7 +210,7 @@ export const education: { when: string; degree: T; where: string; note: T }[] = 
     when: '2020 – 2024',
     degree: { en: 'B.Sc. in Computer Science', it: 'Laurea Triennale in Informatica' },
     where: 'Università degli Studi di Udine',
-    note: { en: 'Thesis on data donation in Italy', it: 'Tesi sulla data donation in Italia' },
+    note: { en: '91/110 · Thesis on data donation in Italy', it: '91/110 · Tesi sulla data donation in Italia' },
   },
 ];
 

@@ -23,6 +23,7 @@ const canonical = new URL(path, site.url).href;
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     {site.googleVerification && <meta name="google-site-verification" content={site.googleVerification} />}
     <meta name="color-scheme" content="light dark" />
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
     <meta property="og:title" content={site.name} />
     <meta property="og:description" content={ui.description[lang]} />
     <meta property="og:url" content={canonical} />
