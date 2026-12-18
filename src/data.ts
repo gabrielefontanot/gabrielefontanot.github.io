@@ -49,6 +49,7 @@ export const ui = {
     skills: { en: 'Skills', it: 'Competenze' } as T,
     beyond: { en: 'Beyond work', it: 'Fuori dal lavoro' } as T,
   },
+  with: { en: 'with', it: 'con' } as T,
   downloadCv: { en: 'Download CV (PDF)', it: 'Scarica il CV (PDF)' } as T,
   status: {
     published: { en: 'Published', it: 'Pubblicato' } as T,
@@ -136,7 +137,17 @@ export const publications: {
   },
 ];
 
-export const projects: { title: T; text: T; tags: string[]; href: string }[] = [
+export const projects: { title: T; text: T; tags: string[]; href: string; with?: { name: string; href: string } }[] = [
+  {
+    title: { en: 'Redundant constraints on GPU', it: 'Vincoli ridondanti su GPU' },
+    text: {
+      en: 'Finding redundant constraints in systems of linear inequalities with CUDA, using parallel reductions and tiling, benchmarked against serial C and OpenMP.',
+      it: 'Rilevamento in CUDA dei vincoli ridondanti in sistemi di disuguaglianze lineari, con riduzioni parallele e tiling, confrontato con C seriale e OpenMP.',
+    },
+    tags: ['CUDA', 'C', 'GPU', 'OpenMP'],
+    href: 'https://github.com/g4ix/cuda-redundancy-elimination',
+    with: { name: 'g4ix', href: 'https://github.com/g4ix' },
+  },
   {
     title: { en: 'Generative AI card game', it: 'Gioco di carte con IA generativa' },
     text: {

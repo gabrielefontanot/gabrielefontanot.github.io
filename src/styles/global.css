@@ -111,3 +111,4 @@ footer { padding-top: 3rem; padding-bottom: 2.5rem; color: var(--muted); font-si
   .timeline, .skills, .news li { grid-template-columns: 1fr; gap: 0.1rem; }
   .timeline dd, .skills dd { margin-bottom: 0.6rem; }
 }
+.card p.with { font-family: var(--mono); font-size: 0.8rem; margin-top: -0.4rem; }
