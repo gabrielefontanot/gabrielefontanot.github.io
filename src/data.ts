@@ -60,17 +60,17 @@ export const ui = {
 
 export const news: { date: string; text: T }[] = [
   {
+    date: '2026-12',
+    text: {
+      en: 'Graduated with an M.Sc. in Computer Science, 110/110 cum laude, University of Udine.',
+      it: "Laurea Magistrale in Informatica, 110/110 e lode, Università di Udine.",
+    },
+  },
+  {
     date: '2026-10',
     text: {
       en: 'Our paper on LLM-supported conversational microlearning is published at MIS4TEL 2026 (Naples).',
       it: "Pubblicato a MIS4TEL 2026 (Napoli) il nostro articolo sul microlearning conversazionale supportato da LLM.",
-    },
-  },
-  {
-    date: '2026',
-    text: {
-      en: 'Graduated with an M.Sc. in Computer Science, 110/110 cum laude, University of Udine.',
-      it: "Laurea Magistrale in Informatica, 110/110 e lode, Università di Udine.",
     },
   },
   {
@@ -189,7 +189,7 @@ export const experience: { when: string; role: T; where: string; text: T }[] = [
 
 export const education: { when: string; degree: T; where: string; note: T }[] = [
   {
-    when: '2024 – 2026',
+    when: '2024 – 12/2026',
     degree: { en: 'M.Sc. in Computer Science, Big Data Analytics', it: 'Laurea Magistrale in Informatica, Big Data Analytics' },
     where: 'Università degli Studi di Udine',
     note: { en: '110/110 cum laude', it: '110/110 e lode' },
