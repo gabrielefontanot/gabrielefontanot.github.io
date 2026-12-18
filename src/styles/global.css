@@ -1,28 +1,27 @@
 /* Colours: light by default, dark when the system asks for it. */
 :root {
-  --bg: #fbfaf7;
-  --surface: #ffffff;
-  --text: #1c1f24;
-  --muted: #5c6370;
-  --line: #e4e2dc;
-  --accent: #0f766e;
-  --accent-soft: #e0f2ef;
-  --review: #9a5b00;
-  --review-soft: #fdf0dc;
-  --sans: 'Inter Variable', system-ui, sans-serif;
-  --mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --bg: #f7f3ea;
+  --surface: transparent;
+  --text: #2a2420;
+  --muted: #6b6057;
+  --line: #d9cfbf;
+  --accent: #8b1e2d;
+  --accent-soft: #f1e2dc;
+  --review: #7a5a10;
+  --review-soft: #efe5cc;
+  --sans: 'Newsreader Variable', Georgia, serif;
+  --mono: 'Newsreader Variable', Georgia, serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #111418;
-    --surface: #181c21;
-    --text: #e6e8eb;
-    --muted: #9aa3ad;
-    --line: #2a3038;
-    --accent: #5eead4;
-    --accent-soft: #123a36;
-    --review: #f5b453;
-    --review-soft: #3a2a10;
+    --bg: #1a1714;
+    --text: #ece4d6;
+    --muted: #a89c8e;
+    --line: #3a332c;
+    --accent: #e8909b;
+    --accent-soft: #3a2226;
+    --review: #e6c27a;
+    --review-soft: #3a3020;
   }
 }
 
@@ -112,3 +111,15 @@ footer { padding-top: 3rem; padding-bottom: 2.5rem; color: var(--muted); font-si
   .timeline dd, .skills dd { margin-bottom: 0.6rem; }
 }
 .card p.with { font-family: var(--mono); font-size: 0.8rem; margin-top: -0.4rem; }
+
+/* Classic style */
+body { font-size: 1.2rem; }
+h1 { font-weight: 500; font-style: italic; letter-spacing: -0.01em; }
+h2 { font-size: 1.35rem; text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--text); font-style: italic; }
+h2::after { display: none; }
+.card { border: 0; border-left: 3px solid var(--accent); border-radius: 0; padding: 0.2rem 0 0.2rem 1.2rem; }
+.grid .card { border-left-color: var(--line); }
+a.project:hover { border-left-color: var(--accent); }
+.chips li { background: none; border-bottom: 1px solid var(--accent); border-radius: 0; padding: 0; }
+.tags li { border: 0; font-style: italic; padding: 0; }
+.brand { font-style: italic; }
