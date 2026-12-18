@@ -15,6 +15,9 @@ npm run build   # crea dist/
 | --- | --- |
 | Tutti i testi (EN e IT), link, news, ricerca, pubblicazioni, progetti, CV | `src/data.ts` |
 | Colori (chiaro e scuro) | in cima a `src/styles/global.css` |
-| CV in PDF | metti il file in `public/cv.pdf` e scrivi `'/cv.pdf'` in `links.cv` |
+| CV in PDF | `public/cv-gabriele-fontanot.pdf` (percorso in `links.cv`) |
+| Foto | `public/foto.jpg` (percorso in `photo`) |
+| Anteprima social, icone | `public/og.png`, `public/favicon.svg`, `public/apple-touch-icon.png` |
+| Verifica Google Search Console | codice del metodo "tag HTML" in `googleVerification` |
 
 Le pagine sono `/` (inglese) e `/it/` (italiano).

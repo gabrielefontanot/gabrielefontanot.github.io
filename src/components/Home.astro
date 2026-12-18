@@ -11,12 +11,18 @@ const contacts = [
   { text: 'linkedin', href: site.links.linkedin },
   { text: 'scholar', href: site.links.scholar },
   { text: 'orcid', href: site.links.orcid },
+  { text: 'cv (pdf)', href: site.links.cv },
 ].filter((c) => c.href);
 ---
 <Base lang={lang} path={lang === 'en' ? '/' : '/it/'}>
   <section class="hero">
-    <p class="kicker">{ui.title[lang]}</p>
-    <h1>{site.name}</h1>
+    <div class="hero-head">
+      <div>
+        <p class="kicker">{ui.title[lang]}</p>
+        <h1>{site.name}</h1>
+      </div>
+      {site.photo && <img class="photo" src={site.photo} alt={site.name} width="140" height="140" />}
+    </div>
     <p class="lead">{ui.about[lang]}</p>
     <ul class="chips">{ui.interests[lang].map((i) => <li>{i}</li>)}</ul>
     <ul class="contacts">

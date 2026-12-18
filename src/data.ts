@@ -6,6 +6,13 @@ export type Lang = 'en' | 'it';
 export const site = {
   url: 'https://gabrielefontanot.github.io',
   name: 'Gabriele Fontanot',
+  // Photo in public/ shown next to the name. Empty = no photo.
+  photo: '/foto.jpg',
+  // Image shown when the link is shared (LinkedIn, WhatsApp, ...).
+  ogImage: '/og.png',
+  // Google Search Console: paste here the code of the "HTML tag" method
+  // (only the content="..." value). Empty = no tag.
+  googleVerification: '',
   links: {
     email: 'fontanotgabriele@gmail.com',
     github: 'https://github.com/gabrielefontanot',
@@ -13,7 +20,7 @@ export const site = {
     scholar: '',
     orcid: '',
     // Path of a CV PDF in public/ (e.g. '/cv.pdf'). Empty = no download button.
-    cv: '',
+    cv: '/cv-gabriele-fontanot.pdf',
   },
 };
 
