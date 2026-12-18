@@ -54,7 +54,7 @@ export const ui = {
     experience: { en: 'Experience', it: 'Esperienze' } as T,
     education: { en: 'Education', it: 'Istruzione' } as T,
     skills: { en: 'Skills', it: 'Competenze' } as T,
-    beyond: { en: 'Beyond work', it: 'Fuori dal lavoro' } as T,
+    beyond: { en: 'In my free time', it: 'Nel tempo libero' } as T,
   },
   with: { en: 'with', it: 'con' } as T,
   thesis: { en: 'Thesis', it: 'Tesi' } as T,
@@ -227,7 +227,7 @@ export const skills: { group: T; items: string }[] = [
   { group: { en: 'Languages', it: 'Linguaggi' }, items: 'Python, R, SQL, C/C++' },
   { group: { en: 'AI & data', it: 'IA e dati' }, items: 'LLM, agentic pipelines, prompt engineering, machine learning' },
   { group: { en: 'Libraries', it: 'Librerie' }, items: 'LangGraph, Pandas, NumPy, scikit-learn, PyMuPDF, Tesseract' },
-  { group: { en: 'Knowledge', it: 'Conoscenza' }, items: 'Knowledge graphs, RDF, ontologies, data modelling' },
+  { group: { en: 'Semantic web', it: 'Web semantico' }, items: 'Knowledge graphs, RDF, ontologies, data modelling' },
   { group: { en: 'Tools', it: 'Strumenti' }, items: 'Git, Docker, LaTeX' },
 ];
 
