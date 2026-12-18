@@ -1,0 +1,46 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import '../styles/global.css';
+import { site, ui, type Lang } from '../data';
+
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const other: Lang = lang === 'en' ? 'it' : 'en';
+const otherPath = other === 'en' ? '/' : '/it/';
+const canonical = new URL(path, site.url).href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{site.name} · {ui.title[lang]}</title>
+    <meta name="description" content={ui.description[lang]} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL('/', site.url).href} />
+    <link rel="alternate" hreflang="it" href={new URL('/it/', site.url).href} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:title" content={site.name} />
+    <meta property="og:description" content={ui.description[lang]} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="profile" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href={lang === 'en' ? '/' : '/it/'}>gf<span>.</span></a>
+      <nav>
+        <a href="#research">{ui.nav.research[lang]}</a>
+        <a href="#publications">{ui.nav.publications[lang]}</a>
+        <a href="#projects">{ui.nav.projects[lang]}</a>
+        <a href="#cv">{ui.nav.cv[lang]}</a>
+        <a class="lang" href={otherPath} hreflang={other} lang={other}>{ui.switchLang[lang]}</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <p>© {new Date().getFullYear()} {site.name}. {ui.footer[lang]}</p>
+    </footer>
+  </body>
+</html>
