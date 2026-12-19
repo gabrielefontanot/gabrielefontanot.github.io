@@ -160,15 +160,6 @@ export const projects: { title: T; text: T; tags: string[]; href: string; with?:
     href: '/ia-generativa-didattica-informatica.pdf',
   },
   {
-    title: { en: 'Exploring data with the R package DataVisualizations', it: 'Esplorare i dati con il pacchetto R DataVisualizations' },
-    text: {
-      en: 'A report that tries the plots of the DataVisualizations package on the Gapminder dataset: MD-plots, density scatter plots, distances, maps and k-means clustering, with a small MacQueen vs Lloyd benchmark. Report in Italian.',
-      it: 'Una relazione che prova i grafici del pacchetto DataVisualizations sul dataset Gapminder: MD-plot, scatter con densità, distanze, mappe e clustering k-means, con un piccolo confronto tra MacQueen e Lloyd.',
-    },
-    tags: ['R', 'Data visualization', 'Clustering'],
-    href: '/pacchetto-r-datavisualizations.pdf',
-  },
-  {
     title: { en: 'Generative AI card game', it: 'Gioco di carte con IA generativa' },
     text: {
       en: 'A complete card game, with story, rulebook, three factions and all the artwork, designed with generative AI. The repository also includes the prompts used.',
@@ -176,6 +167,15 @@ export const projects: { title: T; text: T; tags: string[]; href: string; with?:
     },
     tags: ['Generative AI', 'Prompt engineering'],
     href: 'https://github.com/gabrielefontanot/GenerativeAICardGame',
+  },
+  {
+    title: { en: 'Exploring data with the R package DataVisualizations', it: 'Esplorare i dati con il pacchetto R DataVisualizations' },
+    text: {
+      en: 'A report that tries the plots of the DataVisualizations package on the Gapminder dataset: MD-plots, density scatter plots, distances, maps and k-means clustering, with a small MacQueen vs Lloyd benchmark. Report in Italian.',
+      it: 'Una relazione che prova i grafici del pacchetto DataVisualizations sul dataset Gapminder: MD-plot, scatter con densità, distanze, mappe e clustering k-means, con un piccolo confronto tra MacQueen e Lloyd.',
+    },
+    tags: ['R', 'Data visualization', 'Clustering'],
+    href: '/pacchetto-r-datavisualizations.pdf',
   },
   {
     title: { en: 'US political blogs, 2004', it: 'Blog politici USA, 2004' },
