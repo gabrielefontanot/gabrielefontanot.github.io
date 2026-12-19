@@ -39,8 +39,8 @@ export const ui = {
     cv: { en: 'CV', it: 'CV' } as T,
   },
   about: {
-    en: 'I obtained an M.Sc. in Computer Science at the University of Udine. In my thesis I built an LLM-based pipeline that extracts information from scientific papers and turns it into knowledge graphs. I am interested in data analysis and applied artificial intelligence.',
-    it: "Ho ottenuto una Laurea Magistrale in Informatica presso l'Università di Udine. Nella tesi ho sviluppato una pipeline basata su LLM che estrae informazioni dagli articoli scientifici e le trasforma in knowledge graph. Mi interessano l'analisi dei dati e l'intelligenza artificiale applicata.",
+    en: 'I obtained an M.Sc. in Computer Science from the University of Udine, with a final grade of 110/110 cum laude. In my thesis I built an LLM-based pipeline that extracts information from scientific papers and turns it into knowledge graphs. I am interested in data analysis and applied artificial intelligence.',
+    it: "Ho ottenuto una Laurea Magistrale in Informatica presso l'Università di Udine, con la votazione di 110 e lode. Nella tesi ho sviluppato una pipeline basata su LLM che estrae informazioni dagli articoli scientifici e le trasforma in knowledge graph. Mi interessano l'analisi dei dati e l'intelligenza artificiale applicata.",
   } as T,
   interests: {
     en: ['LLMs & agentic pipelines', 'Generative AI', 'Knowledge graphs & ontologies', 'Data analysis', 'Machine learning'],
@@ -72,8 +72,8 @@ export const news: { date: string; text: T }[] = [
   {
     date: '2026-12',
     text: {
-      en: 'I obtained an M.Sc. in Computer Science at the University of Udine, 110/110 cum laude.',
-      it: "Ho ottenuto una Laurea Magistrale in Informatica presso l'Università di Udine, con 110/110 e lode.",
+      en: 'I obtained an M.Sc. in Computer Science from the University of Udine, with a final grade of 110/110 cum laude.',
+      it: "Ho ottenuto una Laurea Magistrale in Informatica presso l'Università di Udine, con la votazione di 110 e lode.",
     },
   },
   {
