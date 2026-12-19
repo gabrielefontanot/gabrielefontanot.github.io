@@ -72,15 +72,15 @@ export const news: { date: string; text: T }[] = [
   {
     date: '2026-12',
     text: {
-      en: 'Graduated with an M.Sc. in Computer Science, 110/110 cum laude, University of Udine.',
-      it: "Laurea Magistrale in Informatica, 110/110 e lode, Università di Udine.",
+      en: 'I graduated with an M.Sc. in Computer Science from the University of Udine, 110/110 cum laude.',
+      it: "Mi sono laureato in Informatica (magistrale) all'Università di Udine con 110/110 e lode.",
     },
   },
   {
     date: '2026-10',
     text: {
-      en: 'Presented our paper on LLM-supported conversational microlearning at MIS4TEL 2026 in Naples.',
-      it: "Presentato a MIS4TEL 2026 a Napoli il nostro articolo sul microlearning conversazionale supportato da LLM.",
+      en: 'I presented a paper on LLM-supported conversational microlearning at MIS4TEL 2026 in Naples.',
+      it: "Ho presentato a MIS4TEL 2026, a Napoli, un articolo sul microlearning conversazionale supportato da LLM.",
     },
   },
 ];
@@ -101,8 +101,8 @@ export const research: { title: T; text: T; tags: string[]; links: { label: stri
   {
     title: { en: 'Data donation', it: 'Data donation' },
     text: {
-      en: 'How people perceive donating their personal data to research. My B.Sc. thesis studied awareness, mechanisms and social impact of data donation in Italy; the work continues in a study on how volunteers and crowdworkers see it.',
-      it: 'Come le persone vedono la donazione dei propri dati personali alla ricerca. La mia tesi triennale ha studiato consapevolezza, meccanismi e impatto sociale della data donation in Italia; il lavoro prosegue in uno studio su come la percepiscono volontari e crowdworker.',
+      en: 'In my B.Sc. thesis I studied how well known data donation is in Italy, that is, donating your own data to research, and how it works. The work continued with a study on how volunteers and crowdworkers see it.',
+      it: 'Nella tesi triennale ho studiato quanto è conosciuta la data donation in Italia, cioè la donazione dei propri dati alla ricerca, e come funziona. Il lavoro è continuato con uno studio su come la vedono volontari e crowdworker.',
     },
     tags: ['Survey', 'Data analysis', 'R'],
     links: [],
@@ -153,8 +153,8 @@ export const projects: { title: T; text: T; tags: string[]; href: string; with?:
   {
     title: { en: 'Generative AI in computer science teaching', it: "IA generativa nella didattica dell'informatica" },
     text: {
-      en: 'A report on the GenAI-Ped framework and a proposed 3-hour lab, "The Code Judge", where students constrain the AI and stress-test its code. Not yet tried in class. PDF in Italian.',
-      it: 'Relazione sul framework GenAI-Ped e proposta di un laboratorio di 3 ore, «Il Giudice del Codice», in cui gli studenti vincolano l\'IA e ne mettono alla prova il codice. Non ancora sperimentata in classe. PDF.',
+      en: 'A report on the GenAI-Ped framework and a proposed 3-hour lab, "The Code Judge", where students constrain the AI and stress-test its code. The proposal has not been tried in class yet. Report in Italian.',
+      it: 'Relazione sul framework GenAI-Ped e proposta di un laboratorio di 3 ore, «Il Giudice del Codice», in cui gli studenti vincolano l\'IA e ne mettono alla prova il codice. La proposta non è ancora stata provata in classe.',
     },
     tags: ['Generative AI', 'Education', 'UDL'],
     href: '/ia-generativa-didattica-informatica.pdf',
@@ -162,8 +162,8 @@ export const projects: { title: T; text: T; tags: string[]; href: string; with?:
   {
     title: { en: 'Generative AI card game', it: 'Gioco di carte con IA generativa' },
     text: {
-      en: 'A complete card game, with story, rulebook, three factions and all the artwork, designed with generative AI. Prompts included.',
-      it: 'Un gioco di carte completo, con trama, regolamento, tre fazioni e tutta la grafica, progettato con IA generativa. Prompt inclusi.',
+      en: 'A complete card game, with story, rulebook, three factions and all the artwork, designed with generative AI. The repository also includes the prompts used.',
+      it: 'Un gioco di carte completo, con trama, regolamento, tre fazioni e tutta la grafica, progettato con l\'IA generativa. Nel repository ci sono anche i prompt usati.',
     },
     tags: ['Generative AI', 'Prompt engineering'],
     href: 'https://github.com/gabrielefontanot/GenerativeAICardGame',
@@ -194,7 +194,7 @@ export const experience: { when: string; role: T; where: string; text: T }[] = [
     role: { en: 'Junior Knowledge Researcher (intern)', it: 'Junior Knowledge Researcher (tirocinio)' },
     where: 'Cefriel, Milano',
     text: {
-      en: 'Applied research at the intersection of knowledge graphs and LLMs, with data analysis for European research projects.',
+      en: 'Applied research on knowledge graphs and LLMs, with data analysis for European research projects.',
       it: "Ricerca applicata tra knowledge graph e LLM, con contributi di analisi dei dati a progetti di ricerca europei.",
     },
   },
