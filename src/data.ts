@@ -232,12 +232,12 @@ export const education: { when: string; degree: T; where: string; note: T; thesi
   },
 ];
 
-export const skills: { group: T; items: string }[] = [
-  { group: { en: 'Languages', it: 'Linguaggi' }, items: 'Python, R, SQL, C/C++' },
-  { group: { en: 'AI & data', it: 'IA e dati' }, items: 'LLM, agentic pipelines, prompt engineering, machine learning' },
-  { group: { en: 'Libraries', it: 'Librerie' }, items: 'LangGraph, Pandas, NumPy, scikit-learn, PyMuPDF, Tesseract' },
-  { group: { en: 'Semantic web', it: 'Web semantico' }, items: 'Knowledge graphs, RDF, ontologies, data modelling' },
-  { group: { en: 'Tools', it: 'Strumenti' }, items: 'Git, Docker, LaTeX' },
+export const skills: { group: T; items: T }[] = [
+  { group: { en: 'Languages', it: 'Linguaggi' }, items: { en: 'Python, R, SQL, C/C++', it: 'Python, R, SQL, C/C++' } },
+  { group: { en: 'AI & data', it: 'IA e dati' }, items: { en: 'LLMs, agentic pipelines, prompt engineering, machine learning', it: 'LLM, pipeline agentiche, prompt engineering, machine learning' } },
+  { group: { en: 'Libraries', it: 'Librerie' }, items: { en: 'LangGraph, Pandas, NumPy, scikit-learn, PyMuPDF, Tesseract', it: 'LangGraph, Pandas, NumPy, scikit-learn, PyMuPDF, Tesseract' } },
+  { group: { en: 'Semantic web', it: 'Web semantico' }, items: { en: 'Knowledge graphs, RDF, ontologies, data modelling', it: 'Knowledge graph, RDF, ontologie, modellazione dei dati' } },
+  { group: { en: 'Tools', it: 'Strumenti' }, items: { en: 'Git, Docker, LaTeX', it: 'Git, Docker, LaTeX' } },
 ];
 
 export const beyond: T = {

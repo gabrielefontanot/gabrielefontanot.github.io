@@ -99,7 +99,7 @@ const contacts = [
     </dl>
     <h2>{h.skills[lang]}</h2>
     <dl class="skills">
-      {skills.map((s) => (<><dt>{s.group[lang]}</dt><dd>{s.items}</dd></>))}
+      {skills.map((s) => (<><dt>{s.group[lang]}</dt><dd>{s.items[lang]}</dd></>))}
     </dl>
     {site.links.cv && <p><a class="button" href={site.links.cv}>{ui.downloadCv[lang]}</a></p>}
   </section>
