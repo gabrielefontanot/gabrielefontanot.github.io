@@ -79,8 +79,8 @@ export const news: { date: string; text: T }[] = [
   {
     date: '2026-10',
     text: {
-      en: 'I presented a paper on LLM-supported conversational microlearning at MIS4TEL 2026 in Naples.',
-      it: "Ho presentato a MIS4TEL 2026, a Napoli, un articolo sul microlearning conversazionale supportato da LLM.",
+      en: 'A paper I co-authored on LLM-supported conversational microlearning was presented at MIS4TEL 2026 in Naples.',
+      it: "Un articolo di cui sono coautore, sul microlearning conversazionale supportato da LLM, è stato presentato a MIS4TEL 2026, a Napoli.",
     },
   },
 ];
